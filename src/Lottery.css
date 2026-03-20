@@ -1,0 +1,82 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#1f4037,#99f2c8);
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.lottery-container{
+  background:white;
+  padding:40px;
+  border-radius:12px;
+  width:350px;
+
+  text-align:center;
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+  margin-bottom:20px;
+}
+
+.ticket{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  margin:25px 0;
+}
+
+.digit{
+  width:60px;
+  height:60px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:26px;
+  font-weight:bold;
+
+  background:#333;
+  color:white;
+
+  border-radius:10px;
+}
+
+button{
+  padding:12px 20px;
+  border:none;
+  border-radius:6px;
+
+  background:#ff6a00;
+  color:white;
+
+  font-size:16px;
+  cursor:pointer;
+
+  margin-top:10px;
+}
+
+button:hover{
+  background:#ff4500;
+}
+
+.win-msg{
+  color:green;
+  margin-bottom:10px;
+}
+
+.sum{
+  margin-top:15px;
+  color:#555;
+}
